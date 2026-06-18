@@ -1,0 +1,6 @@
+.env
+.lucca-token.json
+node_modules/
+.docs-snapshot/
+.claude/settings.local.json
+.DS_Store

@@ -1,0 +1,54 @@
+{
+  "apiName": "lucca",
+  "docsUrl": "https://developers.luccasoftware.com/openapi-specs/lucca-api@2024-11-01.json",
+  "crawledUrls": [
+    "https://developers.luccasoftware.com/openapi-specs/lucca-api@2024-11-01.json",
+    "https://developers.luccasoftware.com/api-reference/latest/introduction",
+    "https://developers.luccasoftware.com/documentation/using-api/authentication"
+  ],
+  "contentHash": "sha256:0a70b7b47470962e27fdbda6b4c12753fd87bcc9dd10123f3d7c58287af9eaa3",
+  "generatedAt": "2026-06-18T18:30:57Z",
+  "clifyVersion": "0.1.0",
+  "nodeMinVersion": "20",
+  "apiVersion": "2024-11-01",
+  "auth": {
+    "envVar": "LUCCA_CLIENT_ID",
+    "scheme": "oauth2-client-credentials",
+    "tokenUrl": "https://accounts.world.luccasoftware.com/connect/token",
+    "validationCommand": "employees list"
+  },
+  "defaults": [
+    {
+      "envVar": "LUCCA_HOST",
+      "detectCommand": null,
+      "description": "Dedicated Lucca account domain (e.g. example.ilucca.net)",
+      "format": "example.ilucca.net"
+    }
+  ],
+  "manualExtensions": [
+    {
+      "name": "absences",
+      "reason": "Leave/absence data is not exposed by the 2024-11-01 API; added a typed legacy v3 module.",
+      "api": "legacy-v3",
+      "endpoint": "/api/v3/leavePeriods",
+      "auth": { "envVar": "LUCCA_APPLICATION_KEY", "scheme": "lucca-application-key" },
+      "preserveOnSync": true
+    },
+    {
+      "name": "v3 / v4 generic client + catalog",
+      "reason": "The legacy API (~168 operations across 20 products) has no OpenAPI spec; covered by a generic client plus a discovery catalog instead of per-endpoint wrappers.",
+      "api": "legacy-v3-v4",
+      "auth": { "envVar": "LUCCA_APPLICATION_KEY", "scheme": "lucca-application-key" },
+      "catalogFile": "data/legacy-catalog.json",
+      "catalogSource": "https://developers.luccasoftware.com/llms.txt",
+      "preserveOnSync": true
+    },
+    {
+      "name": "MCP server",
+      "reason": "Local stdio MCP bridge so MCP-only clients (Claude Desktop) can use the CLI with this repo's .env.",
+      "file": "mcp/lucca-mcp.mjs",
+      "tools": ["lucca_capabilities", "lucca_catalog", "lucca_cli"],
+      "preserveOnSync": true
+    }
+  ]
+}

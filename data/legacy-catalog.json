@@ -1,0 +1,1332 @@
+{
+ "generatedFrom": "https://developers.luccasoftware.com/llms.txt",
+ "generatedAt": "2026-06-18T19:50:49.206Z",
+ "operationCount": 162,
+ "moduleCount": 14,
+ "modules": {
+  "cleemy-invoices": [
+   {
+    "resource": "booked-documents",
+    "title": "List booked-documents",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/booked-documents/get-booked-documents.md",
+    "desc": "List booked-documents (i.e. invoices and credit notes)."
+   },
+   {
+    "resource": "cost-centers",
+    "title": "Get Cost-Center",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/cost-centers/get-cost-center.md",
+    "desc": "Retrieve a cost-center by its ID."
+   },
+   {
+    "resource": "cost-centers",
+    "title": "List Cost-Centers",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/cost-centers/get-cost-centers.md",
+    "desc": "List cost-centers."
+   },
+   {
+    "resource": "cost-centers",
+    "title": "Import Cost-Centers",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/cost-centers/import-cost-centers.md",
+    "desc": "Import a list of cost-centers. Endpoint to use for bulk import of cost-centers."
+   },
+   {
+    "resource": "cost-centers",
+    "title": "Create a Cost-Center",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/cost-centers/post-cost-center.md",
+    "desc": "Create a new cost-center."
+   },
+   {
+    "resource": "cost-centers",
+    "title": "Update Cost-Center",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/cost-centers/put-cost-center.md",
+    "desc": "Update a cost-center."
+   },
+   {
+    "resource": "documents",
+    "title": "Delete Document",
+    "verb": "delete",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/documents/delete-document.md",
+    "desc": "Delete a document."
+   },
+   {
+    "resource": "documents",
+    "title": "Get Document",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/documents/get-document.md",
+    "desc": "Retrieve a document by its ID."
+   },
+   {
+    "resource": "documents",
+    "title": "Update Document",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/documents/put-document.md",
+    "desc": "Update a document's information (e.g. accounting fields, amounts, supplier details) before booking it."
+   },
+   {
+    "resource": "inbox",
+    "title": "List Inbox Documents",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/inbox/inbox-document/get-inbox-documents.md",
+    "desc": "List documents waiting to be processed in the inbox."
+   },
+   {
+    "resource": "inbox",
+    "title": "Book an Inbox Document",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/inbox/inbox-document/post-inbox-document-booking.md",
+    "desc": "Book (validate) a document from the inbox. No request body is needed."
+   },
+   {
+    "resource": "inbox",
+    "title": "Update Inbox Document",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/inbox/inbox-document/put-inbox-document.md",
+    "desc": "Update an inbox document and optionally attach or create a purchase."
+   },
+   {
+    "resource": "invoices",
+    "title": "Get Invoice",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/invoices/get-invoice.md",
+    "desc": "Retrieve an invoice by its ID."
+   },
+   {
+    "resource": "invoices",
+    "title": "List Invoice Confirmations",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/invoices/get-invoice-confirmations.md",
+    "desc": "List confirmations for an invoice."
+   },
+   {
+    "resource": "invoices",
+    "title": "Confirm an Invoice",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/invoices/post-invoice-confirmation.md",
+    "desc": "Confirm (approve) an invoice."
+   },
+   {
+    "resource": "invoices",
+    "title": "Update Invoice",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/invoices/put-invoice.md",
+    "desc": "Update an invoice."
+   },
+   {
+    "resource": "natures",
+    "title": "Get Nature",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/natures/get-nature.md",
+    "desc": "Retrieve a nature by its ID."
+   },
+   {
+    "resource": "natures",
+    "title": "List Natures",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/natures/get-natures.md",
+    "desc": "List natures."
+   },
+   {
+    "resource": "natures",
+    "title": "Create a Nature",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/natures/post-nature.md",
+    "desc": "Create a new nature."
+   },
+   {
+    "resource": "natures",
+    "title": "Update Nature",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/natures/put-nature.md",
+    "desc": "Update a nature."
+   },
+   {
+    "resource": "purchases",
+    "title": "Get Purchase",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/purchases/get-purchase.md",
+    "desc": "Retrieve a purchase by its ID."
+   },
+   {
+    "resource": "purchases",
+    "title": "List Purchases",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/purchases/get-purchases.md",
+    "desc": "List purchases."
+   },
+   {
+    "resource": "purchases",
+    "title": "List V.A.T. rates",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/purchases/get-vat-rates.md",
+    "desc": "List V.A.T. rates."
+   },
+   {
+    "resource": "purchases",
+    "title": "Create a Purchase",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/purchases/post-purchase.md",
+    "desc": "Create a Purchase."
+   },
+   {
+    "resource": "purchases",
+    "title": "Close a purchase",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/purchases/post-purchase-closing.md",
+    "desc": "Close a purchase"
+   },
+   {
+    "resource": "purchases",
+    "title": "Create a commitment",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/purchases/post-purchase-commitment.md",
+    "desc": "Create a commitment."
+   },
+   {
+    "resource": "suppliers",
+    "title": "Get Supplier",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/suppliers/get-supplier.md",
+    "desc": "Retrieve a supplier by its ID."
+   },
+   {
+    "resource": "suppliers",
+    "title": "List Suppliers",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/suppliers/get-suppliers.md",
+    "desc": "List suppliers."
+   },
+   {
+    "resource": "suppliers",
+    "title": "Create a Supplier",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/suppliers/post-supplier.md",
+    "desc": "Create a new supplier."
+   },
+   {
+    "resource": "suppliers",
+    "title": "Update Supplier",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/suppliers/put-supplier.md",
+    "desc": "Update a supplier."
+   },
+   {
+    "resource": "workflow",
+    "title": "Create a commitment request",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/workflow/post-commitment-request.md",
+    "desc": "Trigger the approval workflow for a purchase commitment. Request body is expected to be empty."
+   },
+   {
+    "resource": "workflow",
+    "title": "Cancel a commitment-request",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-invoices/workflow/post-commitment-request-cancellation.md",
+    "desc": "Cancel a commitment-request."
+   }
+  ],
+  "timmi-timesheet": [
+   {
+    "resource": "reports",
+    "title": "Create a new Report",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/reports/create-a-report.md",
+    "desc": "<Info>   This endpoint does not adhere to the \"v3 API endpoints\" principles.    The \"fields\" query parameter is not supported, but all fields are    systematica"
+   },
+   {
+    "resource": "reports",
+    "title": "Download Report as CSV",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/reports/download-report-as-csv.md",
+    "desc": "<Info>   This endpoint does not adhere to the \"v3 API endpoints\" principles.    The \"fields\" query parameter is not supported, but all fields are    systematica"
+   },
+   {
+    "resource": "reports",
+    "title": "Download Report as Excel",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/reports/download-report-as-excel.md",
+    "desc": "<Info>   This endpoint does not adhere to the \"v3 API endpoints\" principles.    The \"fields\" query parameter is not supported, but all fields are    systematica"
+   },
+   {
+    "resource": "time-entries",
+    "title": "Create new time-entries",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/time-entries/create-new-timeentries.md",
+    "desc": "Create one or multiple time-entries."
+   },
+   {
+    "resource": "time-entries",
+    "title": "Delete a time-entry by id",
+    "verb": "delete",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/time-entries/delete-a-time-entry-by-id.md",
+    "desc": "Delete a time-entry. Deletion is irrevocable."
+   },
+   {
+    "resource": "time-entries",
+    "title": "Delete multiple time-entries",
+    "verb": "delete",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/time-entries/delete-multiple-timeentries.md",
+    "desc": "Delete one or several time-entries. Deletion is irrevocable."
+   },
+   {
+    "resource": "time-entries",
+    "title": "Get a time-entry by id",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/time-entries/get-a-timeentry-by-id.md",
+    "desc": "Retrieve a single time-entry identified by its unique identifier."
+   },
+   {
+    "resource": "time-entries",
+    "title": "TimeEntries update service",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/time-entries/import-time-entries.md",
+    "desc": "## Before using this service"
+   },
+   {
+    "resource": "time-entries",
+    "title": "List multiple time-entries",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/time-entries/list-timeentries.md",
+    "desc": "List all time-entries satisfying query filters."
+   },
+   {
+    "resource": "time-entries",
+    "title": "Update a time-entry by id",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/time-entries/update-a-time-entry-by-id.md",
+    "desc": "Update fields of a single time-entry identified by its unique id."
+   },
+   {
+    "resource": "time-entries",
+    "title": "Update multiple time-entries",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/time-entries/update-multiple-timeentries.md",
+    "desc": "Update one or several time-entries."
+   },
+   {
+    "resource": "timesheets",
+    "title": "List due timesheets",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/timesheets/list-due-timesheets.md",
+    "desc": "List timesheets that are not yet submitted (status: 0)."
+   },
+   {
+    "resource": "timesheets",
+    "title": "List timesheets",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/timesheets/list-timesheets.md",
+    "desc": "List all timesheets satisfying query filters."
+   },
+   {
+    "resource": "workflow",
+    "title": "Approve a timesheet",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/workflow/approve-timesheet.md",
+    "desc": "Approve once the timesheet referenced by its ID, and any timesheets before it pending approval belonging to the same timesheet owner."
+   },
+   {
+    "resource": "workflow",
+    "title": "Cancel a timesheet",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/workflow/cancel-timesheet.md",
+    "desc": "Cancel a timesheet referenced by its ID, and any timesheets after it pending approval belonging to the same timesheet owner."
+   },
+   {
+    "resource": "workflow",
+    "title": "Deny a timesheet",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/workflow/deny-timesheet.md",
+    "desc": "Deny a timesheet with a mandatory comment."
+   },
+   {
+    "resource": "workflow",
+    "title": "Invalidate a timesheet",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/workflow/invalidate-timesheet.md",
+    "desc": "Invalidate a timesheet with a mandatory comment."
+   },
+   {
+    "resource": "workflow",
+    "title": "Remind Timesheets",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/workflow/remind-timesheets.md",
+    "desc": "Remind users of a due timesheet. Sends him/her an email."
+   },
+   {
+    "resource": "workflow",
+    "title": "Submit timesheets",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/workflow/submit-timesheets.md",
+    "desc": "Submit all timesheets for an owner up to the given period, or to the last submittable timesheet."
+   },
+   {
+    "resource": "workflow",
+    "title": "The transfer object",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-timesheet/workflow/transfer.md",
+    "desc": ""
+   }
+  ],
+  "timmi-project": [
+   {
+    "resource": "clients",
+    "title": "Create a new Client",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/clients/create-a-new-client.md",
+    "desc": "Create a new client."
+   },
+   {
+    "resource": "clients",
+    "title": "Delete a Client by id",
+    "verb": "delete",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/clients/delete-a-client-by-id.md",
+    "desc": "Delete a single client. Deletion is irrevocable."
+   },
+   {
+    "resource": "clients",
+    "title": "Get a Client by id",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/clients/get-a-client-by-id.md",
+    "desc": "Retrieve a single client identified by its unique identifier."
+   },
+   {
+    "resource": "clients",
+    "title": "List Clients",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/clients/list-clients.md",
+    "desc": "List clients from an organization."
+   },
+   {
+    "resource": "clients",
+    "title": "Update a Client by id",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/clients/update-a-client-by-id.md",
+    "desc": "Update fields of a single client identified by its unique id."
+   },
+   {
+    "resource": "financials",
+    "title": "List financials by project",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/financials/list-financials-by-project.md",
+    "desc": "Retrieve all financial metrics on projects."
+   },
+   {
+    "resource": "organizations",
+    "title": "List Organizations",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/organizations/list-organizations.md",
+    "desc": "List organizations."
+   },
+   {
+    "resource": "project-services",
+    "title": "Create a new Project Service",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/project-services/create-a-new-project-service.md",
+    "desc": "Create a new Project Service on a project."
+   },
+   {
+    "resource": "project-services",
+    "title": "List a Project's Services",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/project-services/list-a-projects-services.md",
+    "desc": "List all services from a project identified by its unique id."
+   },
+   {
+    "resource": "projects",
+    "title": "Create a new Project",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/projects/create-a-new-project.md",
+    "desc": "Create a new Project"
+   },
+   {
+    "resource": "projects",
+    "title": "Delete a Project by id",
+    "verb": "delete",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/projects/delete-a-project-by-id.md",
+    "desc": "Only projects at \"draft\" status can be deleted."
+   },
+   {
+    "resource": "projects",
+    "title": "Get Project by id",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/projects/get-project-by-id.md",
+    "desc": "Retrieve a project by its unique identifier."
+   },
+   {
+    "resource": "projects",
+    "title": "List Projects",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/projects/list-projects.md",
+    "desc": "List projects from an organization. Only returns a subset of a [Project](reference/Timmi-Project.yaml/components/schemas/Project) fields."
+   },
+   {
+    "resource": "projects",
+    "title": "Update a Project by id",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-project/projects/update-a-project-by-id.md",
+    "desc": "Update an existing Project."
+   }
+  ],
+  "organization": [
+   {
+    "resource": "axis-sections",
+    "title": "Create a new AxisSection",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/axis-sections/create-a-new-axissection.md",
+    "desc": "Create a new AxisSection."
+   },
+   {
+    "resource": "axis-sections",
+    "title": "Delete an AxisSection by id",
+    "verb": "delete",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/axis-sections/delete-an-axissection-by-id.md",
+    "desc": "Delete an AxisSection by id"
+   },
+   {
+    "resource": "axis-sections",
+    "title": "Get an AxisSection by id",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/axis-sections/get-an-axissection-by-id.md",
+    "desc": "Retrieve a single AxisSection by its unique identifier."
+   },
+   {
+    "resource": "axis-sections",
+    "title": "List Axes",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/axis-sections/list-axes.md",
+    "desc": "List all Axes satisfying query filters."
+   },
+   {
+    "resource": "axis-sections",
+    "title": "List AxisSections",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/axis-sections/list-axissections.md",
+    "desc": "List all AxisSections satisfying query filters."
+   },
+   {
+    "resource": "axis-sections",
+    "title": "Update an AxisSection by id",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/axis-sections/update-an-axissection-by-id.md",
+    "desc": "Partial or complete update to an existing AxisSection."
+   },
+   {
+    "resource": "departments",
+    "title": "Get Departement by id (v3)",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/departments/get-departement-by-id-v3.md",
+    "desc": "Retrieve a single Department by its unique identifier."
+   },
+   {
+    "resource": "departments",
+    "title": "List Departements as a tree",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/departments/list-departements-as-a-tree.md",
+    "desc": "List all departments as a tree. Remark: first node is always empty and represents the starting point  of the tree as multiple departments might be set to the hi"
+   },
+   {
+    "resource": "departments",
+    "title": "List departments",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/departments/list-departments.md",
+    "desc": "List departments."
+   },
+   {
+    "resource": "departments",
+    "title": "List Departments (v3)",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/departments/list-departments-v3.md",
+    "desc": "List all Departments satisfying query filters."
+   },
+   {
+    "resource": "departments",
+    "title": "Retrieve a department",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/departments/retrieve-a-department.md",
+    "desc": "Retrieve a department by its ID."
+   },
+   {
+    "resource": "establishments",
+    "title": "List establishments",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/establishments/list-establishments.md",
+    "desc": "Retrieve a list of establishments."
+   },
+   {
+    "resource": "legal-units",
+    "title": "List legal-units",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/organization/legal-units/list-legal-units.md",
+    "desc": "Retrieve a paginated list of legal-units."
+   }
+  ],
+  "schedule": [
+   {
+    "resource": "employee-assignments",
+    "title": "Assign a Working Time Arrangement to an Employee",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/employee-assignments/assign-working-time-arrangement-to-employee.md",
+    "desc": "<Warning> You may not benefit from this feature. Working-time-arrangements are the replacement for the workcycles. If this feature has not been deployed on your"
+   },
+   {
+    "resource": "employee-assignments",
+    "title": "List Employee Assignments",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/employee-assignments/list-employee-assignments.md",
+    "desc": "<Warning> You may not benefit from this feature. Working-time-arrangements are the replacement for the workcycles. If this feature has not been deployed on your"
+   },
+   {
+    "resource": "shift-overrides",
+    "title": "List ShiftOverrides.",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/shift-overrides/list-shift-overrides.md",
+    "desc": "Retrieve a paginated list of ShiftOverrides that satisfy the given query filters."
+   },
+   {
+    "resource": "shift-overrides",
+    "title": "Replace ShiftOverrides for an employee.",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/shift-overrides/replace-shift-overrides.md",
+    "desc": "Replace all ShiftOverrides for a given employee within the specified date range."
+   },
+   {
+    "resource": "userdates",
+    "title": "List UserDates.",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/userdates/list-userdates.md",
+    "desc": "Retrieve a list of UserDates."
+   },
+   {
+    "resource": "workcycle-exceptions",
+    "title": "Create (or update) a WorkCycleException.",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/workcycle-exceptions/create-workcycle-exception.md",
+    "desc": "<Warning> An employee can only have a single `WorkCycleException` on any given half-day (indicated by the `startsAt` date and the `isAm` boolean). As a result, "
+   },
+   {
+    "resource": "workcycle-exceptions",
+    "title": "Delete a WorkCycleException.",
+    "verb": "delete",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/workcycle-exceptions/delete-workcycle-exception.md",
+    "desc": "<Note>The `WorkCycleException`, once deleted, stays available in the API.</Note>"
+   },
+   {
+    "resource": "workcycle-exceptions",
+    "title": "Retrieve a WorkCycleException.",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/workcycle-exceptions/get-workcycle-exception.md",
+    "desc": "Retrieve a single WorkCycleException by its ID."
+   },
+   {
+    "resource": "workcycle-exceptions",
+    "title": "List WorkCycleExceptions.",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/workcycle-exceptions/list-workcycle-exceptions.md",
+    "desc": "Retrieve a paginated list of WorkCycleExceptions that satisfy the  given query filters."
+   },
+   {
+    "resource": "working-time-arrangements",
+    "title": "Get a Collective Schedule from a Working Time Arrangement by id.",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/working-time-arrangements/get-collective-schedule.md",
+    "desc": "<Warning> **This is a beta feature.**  You may not benefit from this feature. Working-time-arrangements are the replacement for the workcycles. If this feature "
+   },
+   {
+    "resource": "working-time-arrangements",
+    "title": "Get a Working Time Arrangement by id.",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/working-time-arrangements/get-working-time-arrangement.md",
+    "desc": "<Warning> **This is a beta feature.**  You may not benefit from this feature. Working-time-arrangements are the replacement for the workcycles. If this feature "
+   },
+   {
+    "resource": "working-time-arrangements",
+    "title": "List Collective Schedules from a Working Time Arrangement",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/working-time-arrangements/list-collective-schedules.md",
+    "desc": "<Warning> **This is a beta feature.**  You may not benefit from this feature. Working-time-arrangements are the replacement for the workcycles. If this feature "
+   },
+   {
+    "resource": "working-time-arrangements",
+    "title": "List Working Time Arrangements.",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/schedule/working-time-arrangements/list-working-time-arrangements.md",
+    "desc": "<Warning> You may not benefit from this feature. Working-time-arrangements are the replacement for the workcycles. If this feature has not been deployed on your"
+   }
+  ],
+  "timmi-absences": [
+   {
+    "resource": "imports",
+    "title": "Get import leaves progress",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/imports/get-import-leaves-progress.md",
+    "desc": "Retrieve the progress of Import leaves API request."
+   },
+   {
+    "resource": "imports",
+    "title": "Import entitlements",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/imports/import-entitlements.md",
+    "desc": "**Import entitlements** credits leave accounts by **adding** the values provided in the import file to the employees' existing balances. Each value in the file "
+   },
+   {
+    "resource": "imports",
+    "title": "Import leaves",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/imports/import-leaves.md",
+    "desc": "Create absences in batch from a CSV file."
+   },
+   {
+    "resource": "imports",
+    "title": "Replace entitlements",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/imports/replace-entitlements.md",
+    "desc": "**Replace entitlements** adjusts leave accounts so that the entitlement total for selected entry types **matches exactly** the values provided in the import fil"
+   },
+   {
+    "resource": "leave-requests",
+    "title": "Approve or deny a leave request",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/leave-requests/approve-or-deny-a-leave-request.md",
+    "desc": "Approve or deny a single Leave Request by its unique identifier"
+   },
+   {
+    "resource": "leave-requests",
+    "title": "Get a leave request by id",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/leave-requests/get-a-leave-request-by-id.md",
+    "desc": "Retrieve a single Leave Request by its unique identifier."
+   },
+   {
+    "resource": "leave-requests",
+    "title": "List leave requests",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/leave-requests/list-leave-requests.md",
+    "desc": "Retrieve a list of Leave Requests."
+   },
+   {
+    "resource": "leave-requests",
+    "title": "Request to cancel a leave request",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/leave-requests/request-to-cancel-a-leave-request.md",
+    "desc": "Request to cancel a single Leave Request by its unique identifier"
+   },
+   {
+    "resource": "leaves",
+    "title": "Cancellation of a leave",
+    "verb": "action",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/leaves/cancellation-of-a-leave.md",
+    "desc": "Cancel a single Leave by its unique identifier."
+   },
+   {
+    "resource": "leaves",
+    "title": "Get a leave by id",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/leaves/get-a-leave-by-id.md",
+    "desc": "Retrieve a single Leave by its unique identifier."
+   },
+   {
+    "resource": "leaves",
+    "title": "List leaves",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/leaves/list-leaves.md",
+    "desc": "Retrieve a list of approved leaves for one or several users on a given period."
+   },
+   {
+    "resource": "sick-leave-certificates",
+    "title": "Get a SickLeaveCertificate",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/sick-leave-certificates/get-sick-leave-certificate.md",
+    "desc": "Retrieve a single SickLeaveCertificate."
+   },
+   {
+    "resource": "sick-leave-certificates",
+    "title": "List SickLeaveCertificates",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-absences/sick-leave-certificates/list-sick-leave-certificates.md",
+    "desc": "Retrieve a paginated list of SickLeaveCertificate objects, which contain further information about certain types of leaves."
+   }
+  ],
+  "pagga-remuneration": [
+   {
+    "resource": "fixed-items",
+    "title": "List fixed items",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-remuneration/fixed-items/list-fixed-items.md",
+    "desc": "Retrieve fixed remuneration items matching a set of filters"
+   },
+   {
+    "resource": "fixed-natures",
+    "title": "Get a fixed nature",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-remuneration/fixed-natures/get-fixed-nature.md",
+    "desc": "Retrieve a single fixed nature from its identifier"
+   },
+   {
+    "resource": "fixed-natures",
+    "title": "List fixed nature categories",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-remuneration/fixed-natures/list-fixed-nature-categories.md",
+    "desc": "List fixed-nature categories."
+   },
+   {
+    "resource": "fixed-natures",
+    "title": "List fixed natures",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-remuneration/fixed-natures/list-fixed-natures.md",
+    "desc": "Retrieve all existing fixed natures"
+   },
+   {
+    "resource": "variable-items",
+    "title": "Create a variable item",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-remuneration/variable-items/create-variable-item.md",
+    "desc": "Create a new variable item attached to an employee work contract."
+   },
+   {
+    "resource": "variable-items",
+    "title": "Delete a variable-item",
+    "verb": "delete",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-remuneration/variable-items/delete-variable-item.md",
+    "desc": "Delete a variable-item."
+   },
+   {
+    "resource": "variable-items",
+    "title": "Retrieve a variable item",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-remuneration/variable-items/get-variable-item.md",
+    "desc": "Retrieve a single variable item by id."
+   },
+   {
+    "resource": "variable-items",
+    "title": "List variable items",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-remuneration/variable-items/list-variable-items.md",
+    "desc": "Retrieve variable remuneration items matching a set of filters"
+   },
+   {
+    "resource": "variable-items",
+    "title": "Update a variable-item",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-remuneration/variable-items/update-variable-item.md",
+    "desc": "Update a variable-item."
+   },
+   {
+    "resource": "variable-natures",
+    "title": "Get a variable nature",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-remuneration/variable-natures/get-variable-nature.md",
+    "desc": "Retrieve a single variable nature from its identifier"
+   },
+   {
+    "resource": "variable-natures",
+    "title": "List variable nature categories",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-remuneration/variable-natures/list-variable-nature-categories.md",
+    "desc": "List variable-nature-categories"
+   },
+   {
+    "resource": "variable-natures",
+    "title": "List variable natures",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-remuneration/variable-natures/list-variable-natures.md",
+    "desc": "Retrieve all existing variable natures"
+   }
+  ],
+  "poplee-training": [
+   {
+    "resource": "realized-trainings",
+    "title": "Delete a realized-training (v2)",
+    "verb": "delete",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/poplee-training/realized-trainings/delete-realized-training-v2.md",
+    "desc": "Delete a realized training by its id."
+   },
+   {
+    "resource": "realized-trainings",
+    "title": "Get a realized-training (v2)",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/poplee-training/realized-trainings/get-realized-training-v2.md",
+    "desc": "Retrieve a single realized-training by its id."
+   },
+   {
+    "resource": "realized-trainings",
+    "title": "List realized-trainings (v2)",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/poplee-training/realized-trainings/get-realized-trainings-v2.md",
+    "desc": "Retrieve a paginated list of realized trainings. It includes all realized trainings that have been manually imported via CSV file, imported through the process "
+   },
+   {
+    "resource": "realized-trainings",
+    "title": "List realized-trainings",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/poplee-training/realized-trainings/list-realized-trainings.md",
+    "desc": "Retrieve a paginated list of realized-trainings for all employees who were present at a closed session.  It also includes all realized training that have been m"
+   },
+   {
+    "resource": "realized-trainings",
+    "title": "Create a realized-training (v2)",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/poplee-training/realized-trainings/post-realized-trainings-v2.md",
+    "desc": "Create a new realized training. It must refer to a training that is in the 'ready' state, and the sessionEndsOn date must be in the past. It is also not possibl"
+   },
+   {
+    "resource": "training-demands",
+    "title": "List training-demands",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/poplee-training/training-demands/list-training-demands.md",
+    "desc": "Retrieve a paginated list of training-demands that satisfy the query filters."
+   },
+   {
+    "resource": "trainings",
+    "title": "List trainings",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/poplee-training/trainings/get-trainings-v1.md",
+    "desc": "Retrieve a paginated list of trainings."
+   },
+   {
+    "resource": "trainings",
+    "title": "List training-categories",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/poplee-training/trainings/list-training-categories.md",
+    "desc": "Retrieve a paginated list of training-categories."
+   },
+   {
+    "resource": "trainings",
+    "title": "List training-providers",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/poplee-training/trainings/list-training-providers.md",
+    "desc": "Retrieve a paginated list of training-providers."
+   },
+   {
+    "resource": "trainings",
+    "title": "Create a training",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/poplee-training/trainings/post-training-v1.md",
+    "desc": "Creates a training with the state 'ready', which by default is not displayed in the public catalog."
+   }
+  ],
+  "cleemy-expenses": [
+   {
+    "resource": "expenseclaimitems",
+    "title": "Get an ExpenseClaimItem by id",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-expenses/expenseclaimitems/get-an-expenseclaimitem-by-id.md",
+    "desc": "Retrieve an expense claim item by its identifier."
+   },
+   {
+    "resource": "expenseclaimitems",
+    "title": "List ExpenseClaimItems",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-expenses/expenseclaimitems/list-expense-claim-items.md",
+    "desc": "Retrieve a list of `expenseClaimItems`."
+   },
+   {
+    "resource": "expenseclaims",
+    "title": "Create a new ExpenseClaim",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-expenses/expenseclaims/create-a-new-expenseclaim.md",
+    "desc": "When a user wants to declare his expenses, he creates an `ExpenseClaim`."
+   },
+   {
+    "resource": "expenseclaims",
+    "title": "List ExpenseClaims",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-expenses/expenseclaims/list-expenseclaims.md",
+    "desc": "Retrieve a list of `ExpenseClaims`."
+   },
+   {
+    "resource": "expenses",
+    "title": "Create a new temporary expense",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-expenses/expenses/create-a-new-temporary-expense.md",
+    "desc": "Create a new temporary-expense-item."
+   },
+   {
+    "resource": "expenses",
+    "title": "Get an ExpenseTempItem by id",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-expenses/expenses/get-an-expensetempitem-by-id.md",
+    "desc": "Retrieve an temporary expense item by its identifier."
+   },
+   {
+    "resource": "expenses",
+    "title": "List ExpenseTempItems",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-expenses/expenses/list-expensetempitems-temporary-expense.md",
+    "desc": "Retrieve a list of `ExpenseTempItems`."
+   },
+   {
+    "resource": "expenses",
+    "title": "Update an ExpenseTempItem by id",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-expenses/expenses/update-an-expensetempitem-by-id.md",
+    "desc": "Update a temporary expense item by its identifier."
+   },
+   {
+    "resource": "exports",
+    "title": "Create an export and retrieve export content",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/cleemy-expenses/exports/post-create-expense-accounting-export.md",
+    "desc": "Create a new export and retrieve the export content directly in the response body for a given business-establishment."
+   }
+  ],
+  "directory": [
+   {
+    "resource": "",
+    "title": "Create a new User",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/directory/create-a-new-user.md",
+    "desc": "Create a new user"
+   },
+   {
+    "resource": "",
+    "title": "Delete a work-contract",
+    "verb": "delete",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/directory/delete-work-contract.md",
+    "desc": "Delete a work-contract by its ID."
+   },
+   {
+    "resource": "",
+    "title": "Get a User by Id",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/directory/get-a-user-by-id.md",
+    "desc": "Retrieve a single User identified by its unique identifier."
+   },
+   {
+    "resource": "",
+    "title": "Retrieve a work-contract",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/directory/get-work-contract.md",
+    "desc": "Retrieve a single work-contract by its ID."
+   },
+   {
+    "resource": "",
+    "title": "List work-contracts",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/directory/get-work-contracts.md",
+    "desc": "Retrieve a paginated collection of work-contracts."
+   },
+   {
+    "resource": "",
+    "title": "List Users",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/directory/list-users.md",
+    "desc": "Retrieve a list of Users."
+   },
+   {
+    "resource": "",
+    "title": "Update a work-contract",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/directory/patch-work-contract.md",
+    "desc": "Update a work-contract by its ID."
+   },
+   {
+    "resource": "",
+    "title": "Create a work-contract",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/directory/post-work-contract.md",
+    "desc": "Create a new work-contract."
+   },
+   {
+    "resource": "",
+    "title": "Update a User by id",
+    "verb": "update",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/directory/update-a-user-by-id.md",
+    "desc": "Update fields of a single User identified by its unique id."
+   }
+  ],
+  "timmi-office": [
+   {
+    "resource": "imports",
+    "title": "Get import user locations analysis",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-office/imports/get-import-user-locations-analysis.md",
+    "desc": "Retrieve the analysis of the Import User Locations API request with the create parameter set to false."
+   },
+   {
+    "resource": "imports",
+    "title": "Get import user locations progress",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-office/imports/get-import-user-locations-progress.md",
+    "desc": "Retrieve the progress of the Import User Locations API request."
+   },
+   {
+    "resource": "imports",
+    "title": "Get import user locations results",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-office/imports/get-import-user-locations-results.md",
+    "desc": "Retrieve the results of the Import User Locations API request with the create parameter set to true."
+   },
+   {
+    "resource": "imports",
+    "title": "Import user locations",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-office/imports/import-user-locations.md",
+    "desc": "Create user locations in batch from a CSV file."
+   },
+   {
+    "resource": "user-locations",
+    "title": "Get specific userLocation",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-office/user-locations/get-user-location.md",
+    "desc": "Get specific userLocation by id"
+   },
+   {
+    "resource": "user-locations",
+    "title": "List userLocations",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-office/user-locations/list-user-locations.md",
+    "desc": "Query employees work locations"
+   },
+   {
+    "resource": "work-locations",
+    "title": "Retrieve specific workLocation",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-office/work-locations/get-work-location.md",
+    "desc": "Get a specific work location by id"
+   },
+   {
+    "resource": "work-locations",
+    "title": "List workLocations",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/timmi-office/work-locations/list-work-locations.md",
+    "desc": "Query all available work locations"
+   }
+  ],
+  "pagga-mealvouchers": [
+   {
+    "resource": "computation",
+    "title": "Retrieve a computation's details",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-mealvouchers/computation/retrieve-a-computations-details.md",
+    "desc": "A computation's details indicate the number of meal voucher to be given to each employee subject to the applicable statutory."
+   },
+   {
+    "resource": "statutory",
+    "title": "List a statutory's distributions",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-mealvouchers/statutory/list-a-statutorys-distributions.md",
+    "desc": "Retrieve all distributions of a specific statutory"
+   },
+   {
+    "resource": "statutory",
+    "title": "List statutories",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-mealvouchers/statutory/list-statutories.md",
+    "desc": "Retrieve all existing statutories. A statutory is the object that contains the application settings."
+   },
+   {
+    "resource": "statutory",
+    "title": "Retrieve a statutory",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-mealvouchers/statutory/retrieve-a-statutory.md",
+    "desc": "Retrieve a single statutory by its ID."
+   },
+   {
+    "resource": "statutory",
+    "title": "Retrieve a statutory's parameters",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/pagga-mealvouchers/statutory/retrieve-a-statutorys-parameters.md",
+    "desc": "Retrieve all general parameters of a specific statutory"
+   }
+  ],
+  "recruitment": [
+   {
+    "resource": "applications",
+    "title": "Create a new application for a job opportunity",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/recruitment/applications/post-application.md",
+    "desc": "This route allows creating a new application for a job opportunity, given candidate information."
+   },
+   {
+    "resource": "job-offers",
+    "title": "List active job offers",
+    "verb": "list",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/recruitment/job-offers/get-job-offers.md",
+    "desc": "Returns an XML file containing company metadata and a list of all currently open job positions."
+   },
+   {
+    "resource": "job-offers",
+    "title": "Get Started With Job-Offers",
+    "verb": "get",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/recruitment/job-offers/job-offer.md",
+    "desc": ""
+   }
+  ],
+  "files": [
+   {
+    "resource": "",
+    "title": "Upload a file",
+    "verb": "create",
+    "kind": "operation",
+    "url": "https://developers.luccasoftware.com/api-reference/legacy/files/post-upload.md",
+    "desc": "Upload a file."
+   }
+  ]
+ }
+}
